@@ -1,0 +1,225 @@
+
+/* PVP branding and polished UI overrides */
+:root {
+    --pvp-green: #008700;
+    --pvp-green-dark: #006000;
+    --pvp-yellow: #BDC029;
+    --pvp-white: #ffffff;
+    --pvp-text: #1f2730;
+    --pvp-muted: #5b6a6d;
+}
+
+body {
+    color: var(--pvp-text);
+}
+
+a,
+.btn-light {
+    color: var(--pvp-green);
+}
+
+a:hover,
+a:focus {
+    color: var(--pvp-green-dark);
+}
+
+body.politics_version .topbar {
+    background-color: var(--pvp-green);
+    color: var(--pvp-white);
+}
+
+body.politics_version .topbar a {
+    color: var(--pvp-yellow);
+}
+
+body.politics_version .header_style_01 .navbar-default {
+    background-color: var(--pvp-white);
+    border-color: rgba(0, 135, 0, 0.12);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.04);
+}
+
+body.politics_version .header_style_01 .navbar-default .navbar-nav > li > a {
+    color: var(--pvp-green);
+    font-weight: 600;
+    padding: 12px 18px;
+}
+
+body.politics_version .header_style_01 .navbar-default .navbar-nav > li > a:hover,
+body.politics_version .header_style_01 .navbar-default .navbar-nav > .active > a {
+    color: var(--pvp-white);
+    background-color: var(--pvp-green);
+    border-radius: 4px;
+}
+
+body.politics_version .header_style_01 .navbar-toggle {
+    border-color: var(--pvp-green);
+}
+
+body.politics_version .header_style_01 .navbar-toggle .icon-bar {
+    background-color: var(--pvp-green);
+}
+
+.grd1,
+.btn-grd,
+.btn-light.btn-radius {
+    background: linear-gradient(135deg, var(--pvp-green) 0%, var(--pvp-yellow) 100%);
+    color: var(--pvp-white) !important;
+    border-color: transparent;
+    box-shadow: 0 18px 32px rgba(0, 135, 0, 0.14);
+}
+
+.grd1:hover,
+.btn-grd:hover,
+.btn-light.btn-radius:hover,
+body.politics_version .grd1:hover,
+body.politics_version .grd1:focus {
+    background: linear-gradient(135deg, var(--pvp-green-dark) 0%, #c0c93a 100%);
+    color: var(--pvp-white) !important;
+}
+
+.btn-light {
+    background-color: var(--pvp-white);
+    border: 1px solid var(--pvp-green);
+    color: var(--pvp-green);
+    transition: all 0.3s ease;
+}
+
+.btn-light:hover,
+.btn-light:focus {
+    background-color: var(--pvp-green);
+    color: var(--pvp-white);
+    border-color: var(--pvp-green-dark);
+}
+
+.section-title h3 {
+    color: var(--pvp-green);
+}
+
+.section-title p.lead {
+    color: var(--pvp-muted);
+}
+
+body.politics_version .participate-wrap,
+body.politics_version .service-widget,
+body.politics_version .message-box,
+body.politics_version .issuse-wrap2,
+body.politics_version .issuse-wrap {
+    border-radius: 12px;
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.08);
+}
+
+body.politics_version .participate-wrap:hover,
+body.politics_version .service-widget:hover,
+body.politics_version .message-box:hover {
+    transform: translateY(-4px);
+    transition: transform 0.3s ease;
+}
+
+body.politics_version .participate-wrap small,
+body.politics_version .section-title span,
+body.politics_version .issuse-wrap h4,
+body.politics_version .message-box h4 {
+    color: var(--pvp-green);
+}
+
+body.politics_version .participate-wrap h4,
+body.politics_version .issuse-wrap2 h4,
+body.politics_version .message-box h2,
+body.politics_version .section-title h3 {
+    color: #163d1b;
+}
+
+body.politics_version .issuse-wrap {
+    border-bottom: 1px dashed rgba(189, 192, 41, 0.5);
+}
+
+body.politics_version .contact_form {
+    background-color: #f7f9f0;
+    border: 1px solid rgba(0, 135, 0, 0.12);
+    padding: 30px;
+}
+
+body.politics_version .contact_form .form-control {
+    background-color: #ffffff;
+    border: 1px solid #d3dcc3;
+    color: var(--pvp-text);
+}
+
+body.politics_version .contact_form .form-control:focus {
+    border-color: var(--pvp-green);
+    box-shadow: 0 0 0 2px rgba(0, 135, 0, 0.12);
+}
+
+body.politics_version .footer,
+body.politics_version .copyrights {
+    background-color: #003e00;
+    color: #f2f5ea;
+}
+
+body.politics_version .footer a,
+body.politics_version .copyrights a {
+    color: var(--pvp-yellow);
+}
+
+body.politics_version .footer a:hover,
+body.politics_version .copyrights a:hover {
+    color: var(--pvp-white);
+}
+
+body.politics_version .gallery-menu .button-group button {
+    background-color: var(--pvp-white);
+    border: 1px solid var(--pvp-green);
+    color: var(--pvp-green);
+}
+
+body.politics_version .gallery-menu .button-group button.active,
+body.politics_version .gallery-menu .button-group button:hover {
+    background-color: var(--pvp-green);
+    color: var(--pvp-white);
+    border-color: var(--pvp-green);
+}
+
+body.politics_version .gallery-single .img-overlay a {
+    background-color: rgba(189, 192, 41, 0.95);
+}
+
+body.politics_version .post-box {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.09);
+}
+
+body.politics_version .post-box .post-thumb .date {
+    background-color: var(--pvp-green);
+}
+
+body.politics_version .message-box,
+body.politics_version .section-title h3,
+body.politics_version .participate-wrap h4,
+body.politics_version .issuse-wrap2 h4 {
+    font-family: 'Exo', sans-serif;
+}
+
+body.politics_version .btn {
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+body.politics_version .hover-up h3,
+body.politics_version .hover-up p {
+    color: #ffffff;
+}
+
+body.politics_version .hover-up {
+    background-color: rgba(0, 135, 0, 0.82);
+}
+
+body.politics_version .footer {
+    padding: 30px 0;
+}
+
+@media (max-width: 991px) {
+    body.politics_version .header_style_01 .navbar-default .navbar-nav > li > a {
+        padding: 10px 12px;
+    }
+}
